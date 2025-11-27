@@ -1,0 +1,1 @@
+The Edge Impulse Ai Model - "Project_inferencing.h" is not included. Please train your own model and place it in library directory.
